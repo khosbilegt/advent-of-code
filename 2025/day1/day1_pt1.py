@@ -1,4 +1,4 @@
-with open('part1.txt', 'r') as file:
+with open('day1.txt', 'r') as file:
     current_dial = 50
     match_count = 0
     total_ops = 0
